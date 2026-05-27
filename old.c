@@ -1,5 +1,5 @@
 #include <stdio.h>
-int countodd(int arr[], int n);
+
 void reverse(int arr[], int n);
 void printarr(int arr[], int n);
 
@@ -26,13 +26,5 @@ void reverse(int arr[], int n)
         int secondval = arr[n - i - 1];
         arr[i] = secondval;
         arr[n - i - 1] = firstval;
-    }
-}
-
-int countodd(int arr[], int n)
-{
-    int count = 0;
-    for (int i = 0; i < n; i++)
-    {
     }
 }
